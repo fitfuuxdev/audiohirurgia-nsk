@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="css/app.css">
 <script>document.documentElement.classList.add('js');</script>
 <style>
+:root{--fx1:#3EE6FF;--fx2:#FF3D7F;--fx3:#B6FF3B}
 
 :root{--bg:#0A0B0F;--panel:#11131A;--ink:#F2F4F8;--mut:#8D94A6;--cyan:#3EE6FF;--pink:#FF3D7F;--ln:#1E2330;--ln2:#2A3142;--disp:'Onest',Arial,sans-serif;--body:'Golos Text',Arial,sans-serif;--scr:'Caveat',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -178,7 +179,7 @@ html.menu-open .nav a{font:800 30px/1.2 var(--disp);text-transform:uppercase;pad
 <main id="top">
 <section class="hero"><div class="wrap">
   <div class="hgrid">
-    <div>
+    <div data-boot>
       <span class="kick"><i></i>Гаранина 15к1 · Золотая Нива · 5,0 на 2ГИС</span>
       <h1>Звук.<br>Охрана.<br><em>Свет</em> <b>и тишина.</b></h1>
       <p class="hsub">«Аудиохирургия» — автокомплекс по установке автосигнализаций с автозапуском, автозвука, тонировки и шумоизоляции. Подберём под машину и бюджет, а не «самое дорогое».</p>
@@ -187,7 +188,7 @@ html.menu-open .nav a{font:800 30px/1.2 var(--disp);text-transform:uppercase;pad
         <a class="btn" href="#price">Прайс на 25 услуг</a>
       </div>
     </div>
-    <figure class="hmedia" data-rv>
+    <figure class="hmedia" data-rv data-par="0.06">
       <span class="tag">Фото из карточки 2ГИС</span>
       <img src="img/audiohirurgia/hero-lg.webp" srcset="img/audiohirurgia/hero-sm.webp 800w, img/audiohirurgia/hero-lg.webp 1600w" sizes="(max-width:1020px) 100vw, 44vw" width="800" height="700" alt="Аудиохирургия — сабвуферы в багажнике, автозвук">
     </figure>
